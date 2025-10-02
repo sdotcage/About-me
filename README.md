@@ -1,4 +1,4 @@
-# Hi, I'm Stephone Cage 👋  
+# Hi, I'm SdotCage 👋  
 *A Visual Storyteller | Aspiring Cybersecurity Professional*  
 
 📸 **14 years of experience as a Photojournalist** — capturing and producing compelling stories for major news organizations.  
